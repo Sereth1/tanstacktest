@@ -1,0 +1,31 @@
+{
+  "projectName": "tanstacktest",
+  "mode": "file-router",
+  "typescript": true,
+  "packageManager": "npm",
+  "includeExamples": true,
+  "tailwind": true,
+  "addOnOptions": {
+    "prisma": {
+      "database": "sqlite"
+    }
+  },
+  "envVarValues": {},
+  "git": true,
+  "routerOnly": false,
+  "version": 1,
+  "framework": "react-cra",
+  "chosenAddOns": [
+    "eslint",
+    "nitro",
+    "sentry",
+    "prisma",
+    "db",
+    "shadcn",
+    "better-auth",
+    "store",
+    "tanstack-query",
+    "table",
+    "resume"
+  ]
+}
